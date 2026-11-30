@@ -9,7 +9,7 @@
 💼 Interested in FinTech, Capital Markets, and AI-driven innovation <br/>
 🚀 Always eager to learn, collaborate, and solve real-world problems through technology <br/>
 
-🌐 My portfolio: [salsabila.dev](salsabila.dev)
+🌐 My portfolio: [salsabila.dev](https://salsabila.dev)
 
  ## What I Do <br/>
 
